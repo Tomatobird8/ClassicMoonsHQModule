@@ -29,9 +29,8 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.8.0") },
                 {OPI.LETHALLIB_GUID, new Version("0.16.2") },
                 {OPI.LOADSTONE_GUID, new Version("0.1.18") },
-                {OPI.CULLFACTORY_GUID, new Version("1.7.0") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.0.0") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("1.7.0") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v1),
@@ -47,9 +46,8 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.8.4") },
                 {OPI.LETHALLIB_GUID, new Version("1.0.1") },
                 {OPI.LOADSTONE_GUID, new Version("0.1.23") },
-                {OPI.CULLFACTORY_GUID, new Version("2.0.4") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.2.0") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("2.0.4") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v1),
@@ -65,9 +63,8 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.9.0") },
                 {OPI.LETHALLIB_GUID, new Version("1.0.1") },
                 {OPI.LOADSTONE_GUID, new Version("0.1.23") },
-                {OPI.CULLFACTORY_GUID, new Version("2.0.4") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.2.0") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("2.0.4") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v1),
@@ -83,10 +80,9 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.11.1") },
                 {OPI.LETHALLIB_GUID, new Version("1.1.1") },
                 {OPI.LOADSTONE_GUID, new Version("0.1.23") },
-                {OPI.CULLFACTORY_GUID, new Version("2.0.4") },
                 {OPI.DERELICTFIX_GUID, new Version("1.0.0") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.2.0") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("2.0.4") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v1),
@@ -102,9 +98,8 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.11.1") },
                 {OPI.LETHALLIB_GUID, new Version("1.1.1") },
                 {OPI.LOADSTONE_GUID, new Version("0.1.23") },
-                {OPI.CULLFACTORY_GUID, new Version("2.0.4") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.2.1") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("2.0.4") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v2),
@@ -116,12 +111,11 @@ public class ClassicMoonsHQModule : BaseUnityPlugin
             requiredMods: new Dictionary<string, Version>{
                 {OPI.LLL_GUID, new Version("1.7.13") },
                 {OPI.PATHFINDINGLAGFIX_GUID, new Version("2.4.2") },
-                {OPI.PATHFINDINGLIB_GUID, new Version("2.4.1") },
+                {OPI.PATHFINDINGLIB_GUID, new Version("2.4.2") },
                 {OPI.STARLANCERAIFIX_GUID, new Version("3.13.2") },
                 {OPI.LETHALLIB_GUID, new Version("1.2.0") },
-                {OPI.CULLFACTORY_GUID, new Version("2.0.11") },
                 {OPI.DERELICT_MOON_PLUGIN_GUID, new Version("1.2.1") } },
-            optionalMods: [],
+            optionalMods: new Dictionary<string, Version>{ {OPI.CULLFACTORY_GUID, new Version("2.0.11") } },
             disallowedMods: [],
             patches: [
                 typeof(LLLConfigLoaderPatcher_v2)
